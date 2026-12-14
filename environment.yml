@@ -1,0 +1,19 @@
+name: notebooks-aemet
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - xarray
+  - scipy
+  - matplotlib
+  - cartopy
+  - pyproj
+  - eccodes
+  - cfgrib
+  - netcdf4
+  - h5netcdf
+  - jupyterlab
+  - ipykernel
+  - pyshp
