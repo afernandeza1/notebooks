@@ -17,7 +17,7 @@ Abre el notebook desde JupyterLab. Para que las rutas `Datos/...` funcionen, ini
 ## Cuadernos
 
 - `visualizar-PGW.ipynb` lee los CSV de estadísticas guardados en `Datos/` y genera histogramas y mapas. Cartopy puede descargar datos geográficos de Natural Earth la primera vez que se dibujan las costas.
-- `Alicante2610_AIFS_ensv2_precipitacion.ipynb` remapea la precipitación GRIB a la rejilla NetCDF AIB_2.5 y genera mapas y estadísticas. Requiere la plantilla `Datos/Mask/lsm_clim_AIB_2.5_h46_aro_VAL2410_aifsv2_m0024_base_aib_m2d_fx.nc` y los GRIB de miembros indicados por `GRIB_PATTERN` en la celda de configuración. El directorio local contiene solo el miembro 0001; para procesar el ensemble completo hacen falta los miembros 0001–0100. El GRIB de 595 MB y la caché `.npy` generada no se incluyen en Git y aparecen en `.gitignore`.
+- `Alicante2610_AIFS_ensv2_precipitacion.ipynb` remapea la precipitación GRIB a la rejilla NetCDF AIB_2.5 y genera mapas y estadísticas. Requiere la plantilla `Datos/Mask/lsm_clim_AIB_2.5_h46_aro_VAL2410_aifsv2_m0024_base_aib_m2d_fx.nc` y los GRIB de miembros indicados por `GRIB_PATTERN` en la celda de configuración.
 
 ## Datos incluidos
 
